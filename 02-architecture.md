@@ -1,0 +1,18 @@
+# BU-SEN _ Second Assignment
+## 1. Shape of system decision
+Meal Flow will be a web based system and staff can access through their device. I chose this because students won't need to download an application to use it. They can simply log in, check their assigned collection centre, and access their QR meal pass 
+The system will have three main parts: the frontend, backend, and database. The frontend will be what students and staff interact with, while the back end will handle login, QR verification, meal allocation, and collection records. The database will store student details and other information needed by the system.
+The backend will use Node.js and Express.js while PostgreSQL will be used for the database, with Prisma helping the backend communicate with it. This follows the back end architecture already proposed by MealFlow.
+I believe this structure will make the system easier to manage and update in the future if more features need to be added 
+## 2. Database decision and how to host it
+For the database, I would use PostgreSQL.MealFlow will need to store student details, assigned collection, meal allocations, and records 
+of students who have collected their meals.
+PostgreSQL will help keep these records organized and connected. For example when a student's QR code is scanned, the system can check if the student is eligible, which centre they belong to, and whether they have already collected their meal.
+I chose PostgreSQL, because it is reliable and suitable for managing the type of information MealFlow needs. It will also help prevent duplicate collection and keep meal records accurate.
+HOSTING PLAN 
+MealFlow will be hosted online so that students and staff can access it from different collection centers. This means the system will not depend on one computer or location, and collection records can be updated as meals are are distributed. The frontend and backend will be deployed online, while the database will also be hosted and connected to the backend. This will allow administrators to monitor the number of meals distributed and the number remaining without having having to visit every centre. I would start with an affordable hosting service that can handle the expected number of users. If the system grows and more students begin using it, the hosting plan can be upgraded when necessary       
+## 3. What to buy and what to build 
+For MealFlow, I would recommend that the school purchase dedicated QR code scanners instead of building custom scanning services. Students will use their phones to display their QR meal passes, while staff will use the scanners provided by the school to scan and verify them. The system will check if the student is eligible and has not already collected a meal before approving the collection. I think buying ready made scanners is a better option because it saves time and avoids the extra cost of building custom devices. It will also be easier to replace or maintain them if they develop faults. Using dedicated scanners will make the collection process more organized and reduce the need for staff to use their personal phones during distribution. 
+Conclusion 
+These decisions are aimed at making MealFlow simple, reliable, and easy to use. A web based system will make it accessible to students and staff, PostgreSQL will help manage the records and online hosting will allow all collection centres to use the same system. Using dedicated QR scanners will also make meal verification easier and faster. Overall these choices will help reduce queues, prevent duplicate meal collection, and make food distribution more organized    
+
